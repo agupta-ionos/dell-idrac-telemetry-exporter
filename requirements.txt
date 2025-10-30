@@ -1,0 +1,5 @@
+# Dell iDRAC Telemetry Exporter Dependencies
+# Python 3.6+ required
+
+requests>=2.25.0
+urllib3>=1.26.0
