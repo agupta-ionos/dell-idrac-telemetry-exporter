@@ -31,7 +31,7 @@ This exporter discovers available telemetry reports from Dell iDRAC systems and 
 
 ```bash
 git clone <repository-url>
-cd telemetry_exporter
+cd dell-idrac-telemetry-exporter
 ```
 
 2. Install required Python packages:
